@@ -1,0 +1,800 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: white;
+}
+
+header {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #07111f;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00aaff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(90deg, #07111f 25%, rgba(7,17,31,0.7)),
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600")
+        center/cover;
+}
+
+.conteudo {
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: #00aaff;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #00aaff;
+}
+
+.descricao {
+    color: #c5d0df;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.botao {
+    display: inline-block;
+    background: #008fe0;
+    color: white;
+    padding: 16px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #006bb0;
+    transform: translateY(-3px);
+}
+
+.empresa, .servicos, .contato {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.empresa p, .contato p {
+    color: #b9c5d4;
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    flex: 1;
+    background: #101f32;
+    padding: 35px 25px;
+    border-radius: 10px;
+    border: 1px solid #1c3855;
+}
+
+.card h3 {
+    color: #00aaff;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #c5d0df;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #040b14;
+    color: #8292a6;
+}
+
+@media (max-width: 700px) {
+    header {
+        height: auto;
+        padding: 25px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+
+/* Animações do site */
+
+.animar {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ==============================
+   ESMARTY - PAGINAS INSTITUCIONAIS
+============================== */
+
+.pagina-topo {
+    background: linear-gradient(120deg, #071829, #123b5d);
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.pagina-topo p,
+.destaque {
+    color: #249de5;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.pagina-topo h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.pagina-topo span {
+    color: #c5d0df;
+    font-size: 17px;
+}
+
+.conteudo-institucional {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+    padding: 90px 10%;
+}
+
+.conteudo-institucional h2 {
+    line-height: 1.3;
+}
+
+.conteudo-institucional p {
+    color: #c5d0df;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.imagem-empresa img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.valores {
+    padding: 80px 10%;
+    text-align: center;
+    background: #0b1929;
+}
+
+.servicos-pagina {
+    padding: 70px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.servico-item {
+    padding: 40px;
+    background: #101f32;
+    border: 1px solid #1c3855;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.servico-item:hover {
+    transform: translateY(-5px);
+    border-color: #249de5;
+}
+
+.numero {
+    color: #249de5;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.servico-item h2 {
+    font-size: 23px;
+}
+
+.servico-item p {
+    color: #c5d0df;
+    line-height: 1.8;
+}
+
+.chamada {
+    padding: 80px 10%;
+    text-align: center;
+    background: #102b43;
+}
+
+.chamada p {
+    margin-bottom: 30px;
+    color: #c5d0df;
+}
+
+.contato-pagina {
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.contato-info p {
+    color: #c5d0df;
+    line-height: 1.8;
+}
+
+.informacao {
+    margin-top: 35px;
+}
+
+
+/* =================================
+   IDENTIDADE VISUAL ESMARTY
+   PRETO, BRANCO E VERMELHO
+================================= */
+
+/* FUNDO GERAL */
+body {
+    background: #050505;
+    color: #ffffff;
+}
+
+/* CABEÇALHO */
+header {
+    background: #000000;
+    border-bottom: 2px solid #d90000;
+}
+
+/* LOGO MAIOR */
+.logo img {
+    width: 250px;
+    height: 85px;
+    object-fit: contain;
+}
+
+/* MENU */
+nav a {
+    color: #ffffff;
+}
+
+nav a:hover {
+    color: #e00000;
+}
+
+/* BANNER PRINCIPAL */
+.hero {
+    background:
+        linear-gradient(90deg, #000000 25%, rgba(0,0,0,0.65)),
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600")
+        center/cover;
+}
+
+/* DESTAQUES */
+.subtitulo,
+h1 span {
+    color: #e00000;
+}
+
+/* DESCRIÇÃO */
+.descricao {
+    color: #dddddd;
+}
+
+/* BOTÕES */
+.botao {
+    background: #d90000;
+    color: #ffffff;
+}
+
+.botao:hover {
+    background: #ffffff;
+    color: #d90000;
+}
+
+/* SEÇÕES */
+.empresa,
+.servicos,
+.contato {
+    background: #080808;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #ffffff;
+}
+
+/* TEXTOS */
+.empresa p,
+.contato p,
+.card p {
+    color: #cccccc;
+}
+
+/* CARDS */
+.card {
+    background: #151515;
+    border: 1px solid #333333;
+    border-top: 3px solid #d90000;
+}
+
+.card h3 {
+    color: #e00000;
+}
+
+/* RODAPÉ */
+footer {
+    background: #000000;
+    color: #aaaaaa;
+    border-top: 1px solid #d90000;
+}
+
+/* PÁGINAS INSTITUCIONAIS */
+.pagina-topo {
+    background: linear-gradient(120deg, #000000, #240000);
+}
+
+.pagina-topo p,
+.destaque {
+    color: #e00000;
+}
+
+.pagina-topo span {
+    color: #cccccc;
+}
+
+/* CONTEÚDO INSTITUCIONAL */
+.conteudo-institucional p {
+    color: #cccccc;
+}
+
+/* VALORES */
+.valores {
+    background: #101010;
+}
+
+/* SERVIÇOS */
+.servico-item {
+    background: #151515;
+    border: 1px solid #333333;
+}
+
+.servico-item:hover {
+    border-color: #e00000;
+}
+
+.numero {
+    color: #e00000;
+}
+
+.servico-item p {
+    color: #cccccc;
+}
+
+/* CHAMADA */
+.chamada {
+    background: #1a0808;
+}
+
+.chamada p {
+    color: #cccccc;
+}
+
+/* CONTATO */
+.formulario {
+    background: #151515;
+    border: 1px solid #333333;
+}
+
+.formulario label {
+    color: #ffffff;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    background: #080808;
+    border: 1px solid #444444;
+    color: #ffffff;
+}
+
+.informacao h3 {
+    color: #e00000;
+}
+
+/* LINKS DE CONTATO */
+.contato-info a {
+    color: #e00000;
+}
+
+.contato-info a:hover {
+    color: #ffffff;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 700px) {
+    .logo img {
+        width: 220px;
+        height: 75px;
+    }
+}
+
+
+.formulario {
+    background: #101f32;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #1c3855;
+}
+
+.formulario label {
+    display: block;
+    margin: 20px 0 8px;
+    color: #dce5ef;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 14px;
+    background: #071829;
+    border: 1px solid #29445e;
+    border-radius: 5px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+.formulario .botao {
+    border: none;
+    margin-top: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+@media (max-width: 700px) {
+    .conteudo-institucional,
+    .servicos-pagina,
+    .contato-pagina {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-topo {
+        padding: 70px 7%;
+    }
+
+    .pagina-topo h1 {
+        font-size: 32px;
+    }
+
+    .conteudo-institucional,
+    .servicos-pagina,
+    .contato-pagina {
+        padding: 55px 7%;
+    }
+
+    .servico-item {
+        padding: 28px;
+    }
+}
+.logo img {
+    width: 180px;
+    height: 60px;
+    object-fit: contain;
+}
+.contato-info a {
+    color: #b60000;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.contato-info a:hover {
+    color: #00a6d6;
+    text-decoration: underline;
+}
+
+.informacao {
+    margin-bottom: 20px;
+}
+
+/* =================================
+   PÁGINA DE CONTATO - ESMARTY
+   PRETO, BRANCO E VERMELHO
+================================= */
+
+.contato-pagina {
+    background: #080808;
+    color: #ffffff;
+}
+
+/* TÍTULO PRINCIPAL */
+.pagina-topo {
+    background: linear-gradient(120deg, #000000, #240000);
+}
+
+.pagina-topo p {
+    color: #e00000;
+}
+
+.pagina-topo h1 {
+    color: #ffffff;
+}
+
+.pagina-topo span {
+    color: #ffffff;
+}
+
+/* TÍTULOS DAS INFORMAÇÕES */
+.contato-pagina h3 {
+    color: #e00000;
+}
+
+/* TEXTOS */
+.contato-pagina p {
+    color: #ffffff;
+    line-height: 1.8;
+}
+
+/* LINKS */
+.contato-info a,
+.informacao a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contato-info a:hover,
+.informacao a:hover {
+    color: #e00000;
+}
+
+/* FORMULÁRIO */
+.formulario {
+    background: #151515;
+    border: 1px solid #333333;
+}
+
+.formulario h2 {
+    color: #e00000;
+}
+
+.formulario label {
+    color: #ffffff;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    background: #080808;
+    color: #ffffff;
+    border: 1px solid #555555;
+}
+
+/* TEXTO DOS CAMPOS */
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: #999999;
+}
+
+/* BOTÃO */
+.formulario .botao {
+    background: #d90000;
+    color: #ffffff;
+    border: none;
+}
+
+.formulario .botao:hover {
+    background: #ffffff;
+    color: #d90000;
+}
+
+/* RODAPÉ */
+footer {
+    background: #000000;
+    color: #ffffff;
+    border-top: 2px solid #d90000;
+}
+
+/* Centralização e espaçamento das dicas */
+
+/* =================================
+   PÁGINA DICAS DE USO - ESMARTY
+================================= */
+
+.dicas {
+    padding: 60px 8%;
+    background: #080808;
+}
+
+.dicas-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 45px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.dica-card {
+    text-align: center;
+    background: #151515;
+    padding: 20px;
+    border: 1px solid #333;
+    border-top: 3px solid #d90000;
+    border-radius: 10px;
+}
+
+.dica-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.dica-card h3 {
+    color: #e00000;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.dica-card p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+/* VÍDEOS */
+
+.videos {
+    padding: 60px 8%;
+    text-align: center;
+    background: #101010;
+}
+
+.videos h2 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.videos > p {
+    color: #cccccc;
+    margin-bottom: 35px;
+}
+
+.videos-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.video-card {
+    background: #151515;
+    padding: 15px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.video-card video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.video-card h3 {
+    color: #e00000;
+    margin-top: 15px;
+}
+
+.video-card p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .dicas-container,
+    .videos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dica-card img {
+        height: 230px;
+    }
+
+    .dicas,
+    .videos {
+        padding: 45px 6%;
+    }
+}
+
